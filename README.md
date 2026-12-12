@@ -1,6 +1,6 @@
 # multi-bot-adapter
 
-![version](https://img.shields.io/badge/version-1.0.0-0EA5E9)
+![version](https://img.shields.io/badge/version-1.0.1-0EA5E9)
 ![release](https://github.com/bucai2417/multi-bot-adapter/actions/workflows/release.yml/badge.svg)
 
 <img src="assets/icon-512.png" alt="icon" width="96" height="96">

@@ -388,9 +388,9 @@ Body:
 - `srv_send_msg: false` 表示只上传，返回 `file_info` 供第二步使用
 - 想一步到位可设 `true`，但无法附带文本内容
 - `file_info` 有 TTL（约 1 小时），需及时发送
-- **当前实现不传 `file_name`**。官方文档标注 `file_type=4` 需要 `file_name`；
-  如果遇到文件上传被拒，在 body 里补 `"file_name": name` 即可（适配器已把文件名
-  保留到临时文件的 suffix 中）
+- **建议始终传 `file_name`**（2026-12-12 实测：带 `file_name` 时
+  图片/视频/文件上传均一次成功，用户端文件名显示正常）。
+  官方文档标注 `file_type=4` 需要 `file_name`，其余类型带上也无害。
 
 ### 6.2 发送媒体消息
 
